@@ -1,0 +1,27 @@
+{
+  "name": "soccer-twitter-bot",
+  "version": "1.0.0",
+  "description": "Automated soccer news Twitter bot with AI-generated posters",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.29",
+    "react": "18.3.0",
+    "react-dom": "18.3.0",
+    "twitter-api-v2": "^1.17.2",
+    "@napi-rs/canvas": "^0.1.53",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
